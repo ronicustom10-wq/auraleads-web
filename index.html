@@ -76,4 +76,823 @@
       </nav>
 
       <div class="flex items-center gap-2.5">
-        <button type="button" onclick="openApiModal()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-slate-100 hover:bg
+        <button type="button" onclick="openApiModal()" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 text-slate-700 px-3 py-2 text-xs font-semibold transition-colors">
+          <span id="navSyncDot" class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+          <span id="navSyncLabel">API Live</span>
+        </button>
+
+        <a href="https://wa.me/628118787699?text=Halo%20AuraLeads%20Data%20Corp%2C%20saya%20tertarik%20dengan%20akses%20data%20proyek%20B2B." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white px-4 py-2 text-xs sm:text-sm font-semibold transition-all shadow-sm">
+          <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
+          <span>Hubungi WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden grid-bg border-b border-slate-200">
+    <div class="absolute inset-0 bg-gradient-to-b from-white/70 via-white/85 to-slate-50 pointer-events-none"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-16 lg:pt-20 lg:pb-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-indigo-600 animate-pulse"></span>
+          <span>Live Data Intelijen Konstruksi &amp; Pengadaan B2B</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-navy-900 leading-[1.1]">
+          Intelijen Proyek &amp; Tender B2B yang <span class="text-indigo-600">Terverifikasi &amp; Siap Eksekusi</span>.
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+          AuraLeads Data Corp memantau izin lingkungan baru, pengumuman tender &amp; RFQ swasta, serta ekspansi pabrik di seluruh Indonesia secara otomatis. Masuk ke peluang proyek lebih cepat sebelum kompetitor Anda.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#live-feed" class="inline-flex items-center gap-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white px-6 py-3.5 text-sm font-semibold transition-all shadow-sm">
+            <span>Lihat Live Intel Feed</span>
+            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <a href="#harga" class="inline-flex items-center gap-2 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 text-navy-900 px-6 py-3.5 text-sm font-semibold transition-all">
+            <span>Lihat Paket Langganan</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-soft">
+          <div class="flex items-center justify-between text-slate-500">
+            <span class="text-xs font-semibold uppercase tracking-wider">Data Aktif Di Feed</span>
+            <i data-lucide="database" class="w-4 h-4 text-indigo-600"></i>
+          </div>
+          <p id="kpiTotal" class="mt-2.5 font-mono text-2xl sm:text-3xl font-extrabold text-navy-900">16+</p>
+          <p class="mt-1 text-xs text-slate-500">Tersinkronisasi otomatis dari sheet</p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-soft">
+          <div class="flex items-center justify-between text-slate-500">
+            <span class="text-xs font-semibold uppercase tracking-wider">Kota Terjangkau</span>
+            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600"></i>
+          </div>
+          <p id="kpiCities" class="mt-2.5 font-mono text-2xl sm:text-3xl font-extrabold text-navy-900">06</p>
+          <p class="mt-1 text-xs text-slate-500">Karawang, Jakarta, Batam, dll.</p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-soft">
+          <div class="flex items-center justify-between text-slate-500">
+            <span class="text-xs font-semibold uppercase tracking-wider">Jalur Akuisisi</span>
+            <i data-lucide="git-branch" class="w-4 h-4 text-amber-600"></i>
+          </div>
+          <p class="mt-2.5 font-mono text-2xl sm:text-3xl font-extrabold text-navy-900">4 Jalur</p>
+          <p class="mt-1 text-xs text-slate-500">Izin, Tender, Ekspansi &amp; Komersial</p>
+        </div>
+
+        <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-soft">
+          <div class="flex items-center justify-between text-slate-500">
+            <span class="text-xs font-semibold uppercase tracking-wider">Status Koneksi</span>
+            <i data-lucide="activity" class="w-4 h-4 text-emerald-500"></i>
+          </div>
+          <p id="kpiStatus" class="mt-2.5 text-lg sm:text-xl font-extrabold text-amber-600">Menghubungkan...</p>
+          <p id="kpiStatusSub" class="mt-1 text-xs text-slate-500">Sumber: Google Apps Script</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Intel Feed Section -->
+  <section id="live-feed" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span id="feedBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+            Sinkronisasi Data...
+          </span>
+          <span class="text-xs text-slate-500">Sumber: Tab <code class="font-mono bg-slate-100 px-1.5 py-0.5 rounded text-slate-700">lembar1</code></span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight">Live Intel Feed Proyek B2B</h2>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <div class="inline-flex rounded-xl bg-slate-200/70 p-1">
+          <button type="button" id="btnViewCards" onclick="setViewMode('cards')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-900 text-white text-xs font-semibold transition-all">
+            <i data-lucide="layout-grid" class="w-3.5 h-3.5"></i> Kartu
+          </button>
+          <button type="button" id="btnViewTable" onclick="setViewMode('table')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-slate-700 hover:text-navy-900 text-xs font-semibold transition-all">
+            <i data-lucide="table" class="w-3.5 h-3.5"></i> Tabel
+          </button>
+        </div>
+
+        <button type="button" onclick="openApiModal()" class="inline-flex items-center gap-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-300 px-3.5 py-2 text-xs font-semibold text-navy-900 transition-colors shadow-sm">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 text-indigo-600"></i>
+          <span>Live Sync / API</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Filter Controls -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-6 shadow-soft flex flex-col lg:flex-row gap-3">
+      <div class="relative flex-1">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+        <input id="searchInput" type="text" placeholder="Cari nama perusahaan, pabrik, rumah sakit, atau kota..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-500" />
+      </div>
+      <div class="flex flex-wrap sm:flex-nowrap gap-3">
+        <select id="cityFilter" class="flex-1 sm:w-44 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+          <option value="ALL">Semua Kota</option>
+        </select>
+        <select id="jalurFilter" class="flex-1 sm:w-52 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500/30">
+          <option value="ALL">Semua Jalur</option>
+          <option value="Jalur 1">Jalur 1 - Izin &amp; PBG</option>
+          <option value="Jalur 2">Jalur 2 - Tender &amp; RFQ</option>
+          <option value="Jalur 3">Jalur 3 - Ekspansi Pabrik</option>
+          <option value="Jalur 4">Jalur 4 - Fasilitas Komersial</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Cards Container -->
+    <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+    <!-- Table Container -->
+    <div id="tableContainer" class="hidden overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-soft">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+            <th class="py-3.5 px-4">Perusahaan / Proyek</th>
+            <th class="py-3.5 px-4">Kota</th>
+            <th class="py-3.5 px-4">Jalur Akuisisi</th>
+            <th class="py-3.5 px-4">Kebutuhan</th>
+            <th class="py-3.5 px-4">Telepon (Preview)</th>
+            <th class="py-3.5 px-4 text-right">Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody" class="divide-y divide-slate-100 text-sm"></tbody>
+      </table>
+    </div>
+
+    <div id="emptyState" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200 mt-4">
+      <i data-lucide="folder-search" class="w-10 h-10 text-slate-300 mx-auto mb-3"></i>
+      <p class="text-sm font-semibold text-navy-900">Tidak ada proyek yang cocok dengan filter Anda.</p>
+      <p class="text-xs text-slate-500 mt-1">Coba ubah kata kunci pencarian atau pilih "Semua Kota".</p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="fitur" class="py-16 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Keunggulan Sistem</span>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy-900">4 Jalur Intelijen Proyek Otomatis</h2>
+        <p class="mt-3 text-sm text-slate-600">Tim riset otomatis kami menyaring sinyal pembelian nyata setiap hari sehingga tim sales Anda fokus ke penawaran, bukan mencari data.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-4">
+            <i data-lucide="file-check-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-1.5">Jalur 1 — Izin &amp; PBG</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Deteksi dini proyek konstruksi dari izin lingkungan, AMDAL/UKL-UPL, dan persetujuan bangunan baru.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+            <i data-lucide="briefcase" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-1.5">Jalur 2 — Tender &amp; RFQ</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Daftar pengumuman tender swasta, permintaan penawaran vendor MEP, sipil, dan renovasi fasilitas.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+            <i data-lucide="factory" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-1.5">Jalur 3 — Ekspansi Pabrik</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Sinyal ekspansi kawasan industri, gudang logistik, dan lini produksi baru di Jawa, Batam, dan Kalimantan.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
+            <i data-lucide="building-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-navy-900 mb-1.5">Jalur 4 — Komersial</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Peluang renovasi dan pembangunan kantor distributor, rumah sakit, klinik, hotel, dan cabang perbankan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="harga" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Paket Berlangganan</span>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy-900">Investasi Data Terjangkau, ROI Cepat</h2>
+      <p class="mt-3 text-sm text-slate-600">Satu proyek yang berhasil dimenangkan sudah menutup biaya langganan Anda untuk bertahun-tahun.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+      <!-- Starter -->
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 flex flex-col shadow-soft">
+        <div>
+          <h3 class="text-lg font-bold text-navy-900">Starter</h3>
+          <p class="text-xs text-slate-500 mt-1">Cocok untuk kontraktor lokal atau vendor spesialis.</p>
+          <div class="mt-5 flex items-baseline gap-1">
+            <span class="text-3xl font-extrabold text-navy-900 font-mono">Rp 350.000</span>
+            <span class="text-xs text-slate-500">/ bulan</span>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm text-slate-600">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Akses daftar proyek mingguan terfilter</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Fokus 1 area / provinsi pilihan</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Nomor telepon &amp; tautan sumber terbuka</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Tanpa duplikat data proyek</span></li>
+          </ul>
+        </div>
+        <a href="https://wa.me/628118787699?text=Halo%20Admin%20AuraLeads%2C%20saya%20ingin%20langganan%20Paket%20Starter%20(Rp%20350.000%2Fbulan)." target="_blank" rel="noopener" class="mt-8 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 py-3 text-sm font-semibold transition-colors">
+          Pilih Paket Starter
+        </a>
+      </div>
+
+      <!-- Pro Enterprise -->
+      <div class="rounded-2xl bg-navy-900 text-white border-2 border-indigo-500 p-7 flex flex-col shadow-xl relative">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full bg-indigo-500 text-white text-[11px] font-bold uppercase tracking-wider">Paling Populer</span>
+        <div>
+          <h3 class="text-lg font-bold">Pro Enterprise</h3>
+          <p class="text-xs text-slate-300 mt-1">Untuk kontraktor umum, MEP &amp; distributor nasional.</p>
+          <div class="mt-5 flex items-baseline gap-1">
+            <span class="text-3xl font-extrabold font-mono">Rp 750.000</span>
+            <span class="text-xs text-slate-300">/ bulan</span>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i> <span>Akses penuh seluruh Indonesia (real-time)</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i> <span>Semua 4 jalur akuisisi proyek aktif</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i> <span>Pitch Angle &amp; sinyal kebutuhan proyek</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i> <span>Ekspor CSV &amp; notifikasi WhatsApp prioritas</span></li>
+          </ul>
+        </div>
+        <a href="https://wa.me/628118787699?text=Halo%20Admin%20AuraLeads%2C%20saya%20ingin%20langganan%20Paket%20Pro%20Enterprise%20(Rp%20750.000%2Fbulan)." target="_blank" rel="noopener" class="mt-8 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white py-3 text-sm font-semibold transition-colors">
+          Aktifkan Pro Enterprise
+        </a>
+      </div>
+
+      <!-- Custom / Exclusive -->
+      <div class="rounded-2xl bg-white border border-slate-200 p-7 flex flex-col shadow-soft">
+        <div>
+          <h3 class="text-lg font-bold text-navy-900">Custom / Exclusive</h3>
+          <p class="text-xs text-slate-500 mt-1">Data eksklusif hanya dijual ke 1 perusahaan.</p>
+          <div class="mt-5 flex items-baseline gap-1">
+            <span class="text-3xl font-extrabold text-navy-900 font-mono">Rp 1.500.000+</span>
+            <span class="text-xs text-slate-500">/ project</span>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm text-slate-600">
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Eksklusivitas penuh (tidak dijual ke kompetitor)</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Riset khusus berdasarkan spesifikasi proyek</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Filter khusus kawasan industri atau instansi</span></li>
+            <li class="flex items-start gap-2.5"><i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i> <span>Pendampingan konsultasi langsung via WA</span></li>
+          </ul>
+        </div>
+        <a href="https://wa.me/628118787699?text=Halo%20Admin%20AuraLeads%2C%20saya%20ingin%20konsultasi%20Paket%20Custom%20%2F%20Exclusive%20Lead." target="_blank" rel="noopener" class="mt-8 w-full inline-flex items-center justify-center gap-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white py-3 text-sm font-semibold transition-colors">
+          Konsultasi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 text-center mb-10">Pertanyaan Umum (FAQ)</h2>
+      <div id="faqContainer" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <div class="w-7 h-7 rounded-lg bg-slate-800 flex items-center justify-center">
+          <i data-lucide="radar" class="w-4 h-4 text-emerald-400"></i>
+        </div>
+        <span class="font-bold text-white text-sm">AuraLeads Data Corp</span>
+      </div>
+      <p class="text-xs">&copy; 2026 AuraLeads Data Corp. All rights reserved.</p>
+      <a href="https://wa.me/628118787699" target="_blank" rel="noopener" class="text-xs text-emerald-400 hover:underline font-medium">
+        WhatsApp: 0811-8787-699
+      </a>
+    </div>
+  </footer>
+
+  <!-- API Sync Modal -->
+  <div id="apiModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between mb-4">
+        <h3 class="text-lg font-bold text-navy-900">Apps Script Live Sync</h3>
+        <button type="button" onclick="closeApiModal()" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-600 mb-4 leading-relaxed">
+        Tempelkan URL Web App Google Apps Script (<code class="font-mono bg-slate-100 px-1 rounded">/exec</code>) dari spreadsheet Anda untuk menyinkronkan data proyek terbaru secara otomatis.
+      </p>
+      <label class="block text-xs font-semibold text-navy-900 mb-1.5">URL Endpoint (/exec)</label>
+      <input id="apiUrlInput" type="url" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-indigo-500/30" placeholder="https://script.google.com/macros/s/.../exec" />
+      <div class="mt-5 flex items-center justify-end gap-2">
+        <button type="button" onclick="closeApiModal()" class="px-4 py-2 rounded-xl text-xs font-semibold text-slate-600 hover:bg-slate-100">Batal</button>
+        <button type="button" id="btnSaveApi" onclick="saveAndSyncApi()" class="px-4 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold">Sinkronkan Sekarang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating AI Sales Assistant Widget -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+    <!-- Chat Window -->
+    <div id="chatWindow" class="hidden w-[340px] sm:w-[370px] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden mb-3 flex flex-col max-h-[520px]">
+      <!-- Header -->
+      <div class="bg-navy-900 text-white px-4 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center">
+            <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold leading-tight">Aura AI Assistant</p>
+            <p class="text-[11px] text-emerald-400 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Online &bull; Terhubung ke Data Live
+            </p>
+          </div>
+        </div>
+        <button type="button" onclick="toggleChat()" class="p-1 rounded-lg hover:bg-white/10 text-slate-300">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Messages -->
+      <div id="chatMessages" class="p-4 space-y-3 overflow-y-auto chat-scroll bg-slate-50 flex-1 min-h-[240px] max-h-[300px] text-xs leading-relaxed">
+        <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 text-slate-700 shadow-sm">
+          Halo! Saya <strong>Aura AI Assistant</strong>. Tanyakan ketersediaan proyek di kota tertentu (contoh: <em>"Ada proyek pabrik terbaru di Karawang?"</em>), jenis proyek, atau harga langganan.
+        </div>
+      </div>
+
+      <!-- Quick Chips -->
+      <div class="px-3 pt-2.5 pb-2 bg-white border-t border-slate-100 flex flex-wrap gap-1.5">
+        <button type="button" onclick="sendQuickPrompt('Ada proyek pabrik terbaru di Karawang?')" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-[11px] font-medium text-slate-600 transition-colors">
+          Ada proyek di Karawang?
+        </button>
+        <button type="button" onclick="sendQuickPrompt('Berapa harga langganan?')" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-[11px] font-medium text-slate-600 transition-colors">
+          Berapa harga langganan?
+        </button>
+        <button type="button" onclick="sendQuickPrompt('Cara buka nomor kontak?')" class="px-2.5 py-1 rounded-full bg-slate-100 hover:bg-indigo-50 hover:text-indigo-700 text-[11px] font-medium text-slate-600 transition-colors">
+          Cara buka nomor kontak?
+        </button>
+        <a href="https://wa.me/628118787699?text=Halo%20Admin%20AuraLeads%20Data%20Corp%2C%20saya%20ingin%20tanya%20data%20proyek%20B2B." target="_blank" rel="noopener" class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold hover:bg-emerald-100 transition-colors">
+          Hubungi Admin WA
+        </a>
+      </div>
+
+      <!-- WA Action Button -->
+      <div class="px-3 pb-2 bg-white">
+        <a href="https://wa.me/628118787699?text=Halo%20Admin%20AuraLeads%20Data%20Corp%2C%20saya%20tertarik%20membuka%20akses%20kontak%20proyek%20B2B." target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-700 py-2 text-[11px] font-bold transition-colors">
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span>Lanjut ke WhatsApp (0811-8787-699)</span>
+        </a>
+      </div>
+
+      <!-- Input -->
+      <form onsubmit="handleChatSubmit(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+        <input id="chatInput" type="text" placeholder="Tanya proyek, kota, atau harga..." class="flex-1 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs focus:outline-none focus:ring-2 focus:ring-indigo-500/30" />
+        <button type="submit" class="w-9 h-9 rounded-xl bg-navy-900 hover:bg-navy-800 text-white flex items-center justify-center shrink-0 transition-colors">
+          <i data-lucide="send" class="w-4 h-4"></i>
+        </button>
+      </form>
+    </div>
+
+    <!-- Toggle Button -->
+    <button type="button" onclick="toggleChat()" class="inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-5 py-3 shadow-xl border border-slate-700 transition-all hover:scale-105">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span class="text-xs sm:text-sm font-bold">Tanya Aura AI</span>
+      <i data-lucide="message-square-text" class="w-4 h-4 text-slate-300"></i>
+    </button>
+  </div>
+
+  <script>
+    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycbxBv1qAu8ySI3Ov0p7ZtRmXC-f26Qv7w1YkFoFRsTI-mRgPZGVPriMoZTEK5Aot5_eV/exec';
+
+    const FALLBACK_PROJECTS = [
+      {
+        nama_perusahaan: 'PT LiuGong Machinery Indonesia',
+        telepon_preview: '0811-xxxx-899',
+        kota: 'Karawang',
+        jalur: 'Jalur 3 - Ekspansi Pabrik',
+        kebutuhan: 'Pembangunan Fasilitas & Ekspansi Lini Perakitan',
+      },
+      {
+        nama_perusahaan: 'KNIC Karawang New Industry City',
+        telepon_preview: '0812-xxxx-412',
+        kota: 'Karawang',
+        jalur: 'Jalur 1 - Izin & PBG',
+        kebutuhan: 'Pengembangan Infrastruktur Kavling Industri Baru',
+      },
+      {
+        nama_perusahaan: 'PT Bosch Indonesia (Divisi Manufaktur)',
+        telepon_preview: '0813-xxxx-705',
+        kota: 'Bekasi',
+        jalur: 'Jalur 2 - Tender & RFQ',
+        kebutuhan: 'Renovasi Fasilitas Produksi & Instalasi MEP',
+      },
+      {
+        nama_perusahaan: 'RS Awal Bros Batam Expansion',
+        telepon_preview: '0811-xxxx-220',
+        kota: 'Batam',
+        jalur: 'Jalur 4 - Fasilitas Komersial',
+        kebutuhan: 'Pembangunan Gedung Rawat Inap & Ruang Operasi',
+      },
+      {
+        nama_perusahaan: 'PT Multi Sukses Mandiri',
+        telepon_preview: '0896-xxxx-312',
+        kota: 'Jakarta',
+        jalur: 'Jalur 4 - Fasilitas Komersial',
+        kebutuhan: 'Proyek / Pengadaan B2B Terverifikasi (Kantor Distributor Baru)',
+      },
+    ];
+
+    // State Aplikasi
+    let projects = [...FALLBACK_PROJECTS];
+    let currentApiUrl = localStorage.getItem('auraleads_api_url') || DEFAULT_API_URL;
+    let viewMode = 'cards';
+    let filterQuery = '';
+    let filterCity = 'ALL';
+    let filterJalur = 'ALL';
+    let isLiveConnected = false;
+
+    // Utilitas Keamanan HTML
+    function escapeHtml(val) {
+      return String(val ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function formatSimpleMarkdown(text) {
+      return escapeHtml(text)
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em>$1</em>')
+        .replace(/\n/g, '<br />');
+    }
+
+    function normalizeProject(item) {
+      if (!item || typeof item !== 'object') return null;
+      const getVal = (...keys) => {
+        for (const k of keys) {
+          if (item[k] !== undefined && item[k] !== null && String(item[k]).trim() !== '') {
+            return String(item[k]).trim();
+          }
+        }
+        return '';
+      };
+      return {
+        nama_perusahaan: getVal('nama_perusahaan', 'Perusahaan', 'perusahaan', 'nama', 'Nama', 'title') || 'Proyek B2B Baru',
+        telepon_preview: getVal('telepon_preview', 'telepon', 'Telepon', 'phone', 'no_telp', 'kontak') || 'Disensor (Aktif)',
+        kota: getVal('kota', 'Kota', 'city', 'lokasi', 'Lokasi', 'wilayah') || 'Indonesia',
+        jalur: getVal('jalur', 'Jalur', 'kategori', 'Kategori', 'sumber', 'source') || 'Jalur 4 - Fasilitas Komersial',
+        kebutuhan: getVal('kebutuhan', 'Kebutuhan', 'proyek', 'Proyek', 'deskripsi', 'Deskripsi', 'signal') || 'Proyek / Pengadaan B2B Terverifikasi',
+      };
+    }
+
+    async function fetchLiveProjects(url) {
+      const targetUrl = url || currentApiUrl;
+      updateConnectionUI('loading');
+      try {
+        const res = await fetch(targetUrl, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const raw = await res.json();
+        const arr = Array.isArray(raw) ? raw : (raw.data || raw.items || raw.projects || []);
+        const normalized = arr.map(normalizeProject).filter(Boolean);
+        if (normalized.length > 0) {
+          projects = normalized;
+          isLiveConnected = true;
+          updateConnectionUI('live');
+        } else {
+          updateConnectionUI('fallback');
+        }
+      } catch (err) {
+        console.warn('Live fetch gagal, memakai fallback:', err);
+        updateConnectionUI('fallback');
+      }
+      populateCityFilter();
+      render();
+    }
+
+    function updateConnectionUI(status) {
+      const dot = document.getElementById('navSyncDot');
+      const kpiStatus = document.getElementById('kpiStatus');
+      const kpiStatusSub = document.getElementById('kpiStatusSub');
+      const badge = document.getElementById('feedBadge');
+
+      if (status === 'live') {
+        dot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+        kpiStatus.textContent = 'Live Sync Aktif';
+        kpiStatus.className = 'mt-2.5 text-lg sm:text-xl font-extrabold text-emerald-600';
+        kpiStatusSub.textContent = 'Sumber: tab lembar1 (Live)';
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span> Live Sync Aktif &bull; ${projects.length} proyek`;
+      } else if (status === 'loading') {
+        dot.className = 'w-2 h-2 rounded-full bg-amber-500 animate-pulse';
+        kpiStatus.textContent = 'Menghubungkan...';
+        kpiStatus.className = 'mt-2.5 text-lg sm:text-xl font-extrabold text-amber-600';
+      } else {
+        dot.className = 'w-2 h-2 rounded-full bg-indigo-500';
+        kpiStatus.textContent = 'Mode Pratinjau';
+        kpiStatus.className = 'mt-2.5 text-lg sm:text-xl font-extrabold text-indigo-600';
+        kpiStatusSub.textContent = 'Data contoh aktif';
+        badge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-semibold';
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-indigo-500"></span> Pratinjau &bull; ${projects.length} proyek`;
+      }
+
+      document.getElementById('kpiTotal').textContent = String(projects.length);
+      const uniqueCities = new Set(projects.map((p) => p.kota).filter(Boolean));
+      document.getElementById('kpiCities').textContent = String(uniqueCities.size).padStart(2, '0');
+    }
+
+    function populateCityFilter() {
+      const select = document.getElementById('cityFilter');
+      const currentVal = select.value;
+      const cities = [...new Set(projects.map((p) => p.kota).filter(Boolean))].sort();
+      select.innerHTML = '<option value="ALL">Semua Kota</option>' +
+        cities.map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+      if (cities.includes(currentVal)) select.value = currentVal;
+    }
+
+    function getFilteredProjects() {
+      return projects.filter((p) => {
+        const q = filterQuery.toLowerCase();
+        const matchQuery = !q ||
+          p.nama_perusahaan.toLowerCase().includes(q) ||
+          p.kota.toLowerCase().includes(q) ||
+          p.jalur.toLowerCase().includes(q) ||
+          p.kebutuhan.toLowerCase().includes(q);
+        const matchCity = filterCity === 'ALL' || p.kota === filterCity;
+        const matchJalur = filterJalur === 'ALL' || p.jalur.toLowerCase().includes(filterJalur.toLowerCase());
+        return matchQuery && matchCity && matchJalur;
+      });
+    }
+
+    function render() {
+      const list = getFilteredProjects();
+      const cardsEl = document.getElementById('cardsContainer');
+      const tableEl = document.getElementById('tableContainer');
+      const tbodyEl = document.getElementById('tableBody');
+      const emptyEl = document.getElementById('emptyState');
+
+      if (list.length === 0) {
+        cardsEl.innerHTML = '';
+        tbodyEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      cardsEl.innerHTML = list.map((p) => {
+        const waText = encodeURIComponent(`Halo Admin AuraLeads, saya tertarik membuka kontak lengkap untuk proyek: ${p.nama_perusahaan} (${p.kota}).`);
+        return `
+          <div class="rounded-2xl bg-white border border-slate-200 p-5 shadow-soft hover:border-indigo-300 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-start justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100 text-[10px] font-bold uppercase tracking-wide">${escapeHtml(p.jalur)}</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-slate-600">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i> ${escapeHtml(p.kota)}
+                </span>
+              </div>
+              <h3 class="text-base font-bold text-navy-900 leading-snug">${escapeHtml(p.nama_perusahaan)}</h3>
+              <p class="mt-2 text-xs text-slate-600 leading-relaxed">${escapeHtml(p.kebutuhan)}</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5 text-xs font-mono text-slate-700 bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-200">
+                <i data-lucide="lock" class="w-3 h-3 text-amber-600"></i>
+                <span>${escapeHtml(p.telepon_preview)}</span>
+              </div>
+              <a href="https://wa.me/628118787699?text=${waText}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 hover:text-emerald-800 bg-emerald-50 hover:bg-emerald-100 px-3 py-1.5 rounded-lg transition-colors">
+                Buka Kontak <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      tbodyEl.innerHTML = list.map((p) => {
+        const waText = encodeURIComponent(`Halo Admin AuraLeads, saya tertarik membuka kontak lengkap untuk proyek: ${p.nama_perusahaan} (${p.kota}).`);
+        return `
+          <tr class="hover:bg-slate-50/80 transition-colors">
+            <td class="py-3.5 px-4 font-semibold text-navy-900">${escapeHtml(p.nama_perusahaan)}</td>
+            <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">${escapeHtml(p.kota)}</td>
+            <td class="py-3.5 px-4"><span class="px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[11px] font-semibold whitespace-nowrap">${escapeHtml(p.jalur)}</span></td>
+            <td class="py-3.5 px-4 text-slate-600 text-xs max-w-xs">${escapeHtml(p.kebutuhan)}</td>
+            <td class="py-3.5 px-4 font-mono text-xs text-slate-700 whitespace-nowrap">${escapeHtml(p.telepon_preview)}</td>
+            <td class="py-3.5 px-4 text-right whitespace-nowrap">
+              <a href="https://wa.me/628118787699?text=${waText}" target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 hover:underline">Buka WA</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      if (viewMode === 'cards') {
+        cardsEl.classList.remove('hidden');
+        tableEl.classList.add('hidden');
+      } else {
+        cardsEl.classList.add('hidden');
+        tableEl.classList.remove('hidden');
+      }
+
+      lucide.createIcons();
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      const btnCards = document.getElementById('btnViewCards');
+      const btnTable = document.getElementById('btnViewTable');
+      if (mode === 'cards') {
+        btnCards.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-900 text-white text-xs font-semibold transition-all';
+        btnTable.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-slate-700 hover:text-navy-900 text-xs font-semibold transition-all';
+      } else {
+        btnTable.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-navy-900 text-white text-xs font-semibold transition-all';
+        btnCards.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-slate-700 hover:text-navy-900 text-xs font-semibold transition-all';
+      }
+      render();
+    }
+
+    // API Modal
+    const apiModal = document.getElementById('apiModal');
+    function openApiModal() {
+      document.getElementById('apiUrlInput').value = currentApiUrl;
+      apiModal.classList.remove('hidden');
+    }
+    function closeApiModal() {
+      apiModal.classList.add('hidden');
+    }
+    async function saveAndSyncApi() {
+      const val = document.getElementById('apiUrlInput').value.trim();
+      if (!val) return;
+      const btn = document.getElementById('btnSaveApi');
+      btn.disabled = true;
+      btn.textContent = 'Menyinkronkan...';
+      currentApiUrl = val;
+      localStorage.setItem('auraleads_api_url', val);
+      await fetchLiveProjects(val);
+      btn.disabled = false;
+      btn.textContent = 'Sinkronkan Sekarang';
+      closeApiModal();
+    }
+    apiModal.addEventListener('click', (e) => {
+      if (e.target === apiModal) closeApiModal();
+    });
+
+    // FAQ Data & Renderer
+    const FAQ_DATA = [
+      {
+        q: 'Dari mana sumber data proyek AuraLeads berasal?',
+        a: 'Data dihimpun otomatis dari 4 jalur akuisisi: pengumuman Izin Lingkungan & PBG (Jalur 1), Tender & RFQ Swasta (Jalur 2), ekspansi pabrik & pembukaan fasilitas industri (Jalur 3), serta proyek komersial baru (Jalur 4).',
+      },
+      {
+        q: 'Mengapa nomor telepon di halaman depan disensor?',
+        a: 'Untuk menjaga kualitas dan eksklusivitas data bagi pelanggan berlangganan. Pratinjau publik menampilkan nama proyek, kota, dan jalur akuisisi; nomor telepon lengkap langsung dibuka setelah paket aktif.',
+      },
+      {
+        q: 'Apakah data mencakup seluruh wilayah Indonesia?',
+        a: 'Ya. Saat ini feed mencakup kota-kota industri dan bisnis utama seperti Karawang, Bekasi/Cikarang, Jakarta, Batam, Balikpapan, Bandung, dan wilayah lainnya di Indonesia.',
+      },
+      {
+        q: 'Bagaimana cara mengaktifkan paket langganan?',
+        a: 'Klik tombol WhatsApp pada paket pilihan Anda (Starter, Pro Enterprise, atau Custom) untuk terhubung langsung dengan Admin di 0811-8787-699.',
+      },
+    ];
+
+    function renderFaq() {
+      const container = document.getElementById('faqContainer');
+      container.innerHTML = FAQ_DATA.map((item, idx) => `
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden">
+          <button type="button" onclick="toggleFaq(${idx})" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm text-navy-900">
+            <span>${escapeHtml(item.q)}</span>
+            <i data-lucide="chevron-down" id="faqIcon-${idx}" class="w-4 h-4 text-slate-400 transition-transform shrink-0"></i>
+          </button>
+          <div id="faqAns-${idx}" class="hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed">${escapeHtml(item.a)}</div>
+        </div>
+      `).join('');
+    }
+    function toggleFaq(idx) {
+      const ans = document.getElementById(`faqAns-${idx}`);
+      const icon = document.getElementById(`faqIcon-${idx}`);
+      ans.classList.toggle('hidden');
+      icon.classList.toggle('rotate-180');
+    }
+
+    // Aura AI Sales Assistant
+    function toggleChat() {
+      document.getElementById('chatWindow').classList.toggle('hidden');
+      lucide.createIcons();
+    }
+
+    function appendMessage(role, html) {
+      const box = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      if (role === 'user') {
+        div.className = 'bg-navy-900 text-white rounded-2xl rounded-tr-sm p-3 ml-auto max-w-[85%] shadow-sm';
+        div.textContent = html;
+      } else {
+        div.className = 'bg-white border border-slate-200 rounded-2xl rounded-tl-sm p-3 text-slate-700 max-w-[92%] shadow-sm';
+        div.innerHTML = html;
+      }
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function getBotReply(input) {
+      const q = input.toLowerCase().trim();
+
+      // 1. Prioritas Utama: Pencarian Kota / Jenis Proyek dari Data Live
+      const keywords = [
+        'karawang', 'jakarta', 'bekasi', 'cikarang', 'batam', 'balikpapan',
+        'bandung', 'surabaya', 'semarang', 'pati', 'rembang', 'rumah sakit',
+        'pabrik', 'bank', 'tender', 'renovasi', 'klinik', 'gudang', 'kantor', 'hotel'
+      ];
+
+      const matchedKeyword = keywords.find((kw) => q.includes(kw));
+      if (matchedKeyword && Array.isArray(projects)) {
+        const matches = projects.filter((p) => {
+          const haystack = `${p.nama_perusahaan || ''} ${p.kota || ''} ${p.jalur || ''} ${p.kebutuhan || ''}`.toLowerCase();
+          return haystack.includes(matchedKeyword);
+        });
+
+        if (matches.length > 0) {
+          const listText = matches
+            .slice(0, 4)
+            .map(
+              (p) =>
+                `• **${p.nama_perusahaan}** (${p.kota}) — ${p.kebutuhan} | Telp: *${p.telepon_preview}*`
+            )
+            .join('\n');
+
+          const extra = matches.length > 4
+            ? `\n...dan **${matches.length - 4}** proyek lainnya di *Live Intel Feed*.`
+            : '';
+
+          return `Saat ini ada **${matches.length} proyek** terkait **"${matchedKeyword}"** di data live:\n\n${listText}${extra}\n\nUntuk membuka nomor kontak lengkap & tautan sumber asli, klik tombol hijau **Lanjut ke WhatsApp** di bawah.`;
+        }
+      }
+
+      // 2. Cek Pertanyaan Harga / Paket
+      if (q.includes('harga') || q.includes('paket') || q.includes('biaya') || q.includes('langganan') || q.includes('promo')) {
+        return `Berikut pilihan paket **AuraLeads Data Corp**:\n\n• **Starter** – Rp 350.000/bulan (Akses area pilihan, update mingguan, kontak terbuka)\n• **Pro Enterprise (Terpopuler)** – Rp 750.000/bulan (Akses penuh nasional real-time, Pitch Angle & ekspor CSV)\n• **Custom / Exclusive Lead** – Mulai Rp 1.500.000+ (Data eksklusif 1 vendor atau riset khusus)\n\nUntuk pemesanan atau tanya-tanya area, silakan klik tombol hijau **Lanjut ke WhatsApp** di bawah.`;
+      }
+
+      // 3. Cek Pertanyaan Cara Buka Kontak / Sensor Nomor
+      if (q.includes('kontak') || q.includes('nomor') || q.includes('telepon') || q.includes('sensor') || q.includes('buka')) {
+        return `Untuk menjaga eksklusivitas data, seluruh nomor telepon di halaman publik memang disensor (contoh: *0811-xxxx-899*).\n\nNomor telepon lengkap & tautan sumber asli langsung dibuka setelah Anda mengaktifkan paket langganan melalui WhatsApp Admin di **0811-8787-699**.`;
+      }
+
+      // 4. Cek Permintaan Hubungi Admin / WA (kata "wa" utuh agar tidak bentrok dengan "karawang")
+      if (/\bwa\b/.test(q) || q.includes('whatsapp') || q.includes('admin') || q.includes('hubungi')) {
+        return `Anda dapat langsung terhubung dengan Admin **AuraLeads Data Corp** melalui WhatsApp di **0811-8787-699** (klik tombol hijau *Lanjut ke WhatsApp* di bawah).`;
+      }
+
+      // 5. Balasan Default
+      return `Halo! Saya **Aura AI Assistant**. Anda bisa menanyakan ketersediaan proyek berdasarkan **kota** (contoh: *"Ada proyek di Karawang?"*), **jenis proyek** (*pabrik, rumah sakit, renovasi*), atau **harga langganan**.`;
+    }
+
+    function sendQuickPrompt(text) {
+      appendMessage('user', text);
+      setTimeout(() => {
+        appendMessage('bot', formatSimpleMarkdown(getBotReply(text)));
+      }, 250);
+    }
+
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = '';
+      sendQuickPrompt(text);
+    }
+
+    // Event Listeners
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      filterQuery = e.target.value;
+      render();
+    });
+    document.getElementById('cityFilter').addEventListener('change', (e) => {
+      filterCity = e.target.value;
+      render();
+    });
+    document.getElementById('jalurFilter').addEventListener('change', (e) => {
+      filterJalur = e.target.value;
+      render();
+    });
+
+    // Init
+    renderFaq();
+    populateCityFilter();
+    render();
+    fetchLiveProjects(currentApiUrl);
+  </script>
+</body>
+</html>
