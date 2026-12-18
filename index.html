@@ -405,9 +405,9 @@
   </div>
 
   <!-- Floating AI Sales Assistant Widget -->
-  <div class="fixed bottom-20 sm:bottom-6 right-4 sm:right-5 z-50 flex flex-col items-end">
+  <div class="fixed bottom-20 sm:bottom-6 right-3 sm:right-5 z-50 flex flex-col items-end">
     <!-- Chat Window -->
-    <div id="chatWindow" class="hidden w-[calc(100vw-2.5rem)] max-w-[320px] sm:w-[320px] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden mb-3 flex flex-col max-h-[calc(100vh-140px)]">
+    <div id="chatWindow" class="hidden w-[calc(100vw-2.5rem)] max-w-[310px] sm:w-[310px] bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden mb-3 flex flex-col max-h-[calc(100vh-140px)]">
       <!-- Header -->
       <div class="bg-navy-900 text-white px-4 py-3 flex items-center justify-between">
         <div class="flex items-center gap-2.5">
@@ -464,7 +464,7 @@
     </div>
 
     <!-- Toggle Button -->
-    <button type="button" onclick="toggleChat()" class="inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-5 py-3 shadow-xl border border-slate-700 transition-all hover:scale-105">
+    <button id="auraToggleBtn" type="button" onclick="toggleChat()" class="inline-flex items-center gap-2.5 rounded-full bg-navy-900 hover:bg-navy-800 text-white px-5 py-3 shadow-xl border border-slate-700 transition-all hover:scale-105">
       <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
       <span class="text-xs sm:text-sm font-bold">Tanya Aura AI</span>
       <i data-lucide="message-square-text" class="w-4 h-4 text-slate-300"></i>
@@ -785,9 +785,12 @@
 
     // Aura AI Sales Assistant
     function toggleChat() {
-      document.getElementById('chatWindow').classList.toggle('hidden');
-      lucide.createIcons();
-    }
+  const win = document.getElementById('chatWindow');
+  const btn = document.getElementById('auraToggleBtn');
+  const isHidden = win.classList.toggle('hidden');
+  if (btn) btn.classList.toggle('hidden', !isHidden);
+  lucide.createIcons();
+}
 
     function appendMessage(role, html) {
       const box = document.getElementById('chatMessages');
